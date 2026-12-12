@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-07 by Central Bank of Suriname — 22 rates. Updated 2026-12-08.</summary>
+<summary>Table as text: published 2026-12-07 by Central Bank of Suriname (the API currently flags this table as stale) — 22 rates. Updated 2026-12-12.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
