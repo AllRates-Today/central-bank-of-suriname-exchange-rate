@@ -32,32 +32,32 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-24 by Central Bank of Suriname (the API currently flags this table as stale) — 22 rates. Updated 2026-12-29.</summary>
+<summary>Table as text: published 2026-12-29 by Central Bank of Suriname — 22 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AWG | SRD | buy | 20.648 |
-| AWG | SRD | sell | 21.053 |
-| BBD | SRD | buy | 18.322 |
-| BBD | SRD | sell | 18.681 |
-| BRL | SRD | buy | 6.576 |
-| BRL | SRD | sell | 6.705 |
-| CNY | SRD | buy | 5.545 |
-| CNY | SRD | sell | 5.653 |
-| EUR | SRD | buy | 39.6 |
-| EUR | SRD | sell | 40.65 |
-| GBP | SRD | buy | 47.432 |
-| GBP | SRD | sell | 48.362 |
-| GYD | SRD | buy | 0.1766 |
-| GYD | SRD | sell | 0.18007 |
-| TTD | SRD | buy | 5.481 |
-| TTD | SRD | sell | 5.588 |
-| USD | SRD | buy | 37.166 |
-| USD | SRD | sell | 37.64 |
-| XCD | SRD | buy | 13.765 |
-| XCD | SRD | sell | 14.035 |
-| XCG | SRD | buy | 20.421 |
-| XCG | SRD | sell | 20.821 |
+| AWG | SRD | buy | 20.654 |
+| AWG | SRD | sell | 21.059 |
+| BBD | SRD | buy | 18.327 |
+| BBD | SRD | sell | 18.686 |
+| BRL | SRD | buy | 6.545 |
+| BRL | SRD | sell | 6.673 |
+| CNY | SRD | buy | 5.572 |
+| CNY | SRD | sell | 5.681 |
+| EUR | SRD | buy | 39.623 |
+| EUR | SRD | sell | 40.541 |
+| GBP | SRD | buy | 47.52 |
+| GBP | SRD | sell | 48.451 |
+| GYD | SRD | buy | 0.17666 |
+| GYD | SRD | sell | 0.18012 |
+| TTD | SRD | buy | 5.468 |
+| TTD | SRD | sell | 5.575 |
+| USD | SRD | buy | 37.178 |
+| USD | SRD | sell | 37.663 |
+| XCD | SRD | buy | 13.769 |
+| XCD | SRD | sell | 14.039 |
+| XCG | SRD | buy | 20.427 |
+| XCG | SRD | sell | 20.828 |
 
 </details>
 
