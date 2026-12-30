@@ -32,31 +32,42 @@ The image is rendered live, so it follows the central bank's publications on npm
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-29 by Central Bank of Suriname — 22 rates. Updated 2026-12-29.</summary>
+<summary>Table as text: published 2026-12-29 by Central Bank of Suriname — 33 rates. Updated 2026-12-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AWG | SRD | buy | 20.654 |
+| AWG | SRD | middle | 20.8565 |
 | AWG | SRD | sell | 21.059 |
 | BBD | SRD | buy | 18.327 |
+| BBD | SRD | middle | 18.5065 |
 | BBD | SRD | sell | 18.686 |
 | BRL | SRD | buy | 6.545 |
+| BRL | SRD | middle | 6.609 |
 | BRL | SRD | sell | 6.673 |
 | CNY | SRD | buy | 5.572 |
+| CNY | SRD | middle | 5.6265 |
 | CNY | SRD | sell | 5.681 |
 | EUR | SRD | buy | 39.623 |
+| EUR | SRD | middle | 40.082 |
 | EUR | SRD | sell | 40.541 |
 | GBP | SRD | buy | 47.52 |
+| GBP | SRD | middle | 47.9855 |
 | GBP | SRD | sell | 48.451 |
 | GYD | SRD | buy | 0.17666 |
+| GYD | SRD | middle | 0.17839 |
 | GYD | SRD | sell | 0.18012 |
 | TTD | SRD | buy | 5.468 |
+| TTD | SRD | middle | 5.5215 |
 | TTD | SRD | sell | 5.575 |
 | USD | SRD | buy | 37.178 |
+| USD | SRD | middle | 37.4205 |
 | USD | SRD | sell | 37.663 |
 | XCD | SRD | buy | 13.769 |
+| XCD | SRD | middle | 13.904 |
 | XCD | SRD | sell | 14.039 |
 | XCG | SRD | buy | 20.427 |
+| XCG | SRD | middle | 20.6275 |
 | XCG | SRD | sell | 20.828 |
 
 </details>
